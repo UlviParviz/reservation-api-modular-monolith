@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "cross-env NODE_ENV=development ts-node-dev --respawn src/server.ts",
     "build": "tsc",
-    "start": "cross-env NODE_ENV=production node dist/server.js",
+   "start": "node dist/server.js",
     "migrate:dev": "cross-env NODE_ENV=development ts-node src/database/migrate.ts",
     "seed:dev": "cross-env NODE_ENV=development ts-node src/database/seed.ts",
     "migrate:prod": "node dist/database/migrate.js",
